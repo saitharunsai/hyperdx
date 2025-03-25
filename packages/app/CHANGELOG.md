@@ -1,5 +1,25 @@
 # @hyperdx/app
 
+## 2.0.0-beta.13
+
+### Patch Changes
+
+- 2e350e2: feat: implement logs > metrics correlation flow + introduce convertV1ChartConfigToV2
+- a9dfa14: Added support to CTE rendering where you can now specify a CTE using a full chart config object instance. This CTE capability is then used to avoid the URI too long error for delta event queries.
+- 5db2767: Fixed CI linting and UI release task.
+- 2580ddd: chore: bump next to v13.5.10
+- 5044083: Session Replay tab for traces is disabled unless the source is configured with a sessionId
+- e5a210a: feat: support search on multi implicit fields (BETA)
+- Updated dependencies [50ce38f]
+- Updated dependencies [2e350e2]
+- Updated dependencies [a9dfa14]
+- Updated dependencies [b9f7d32]
+- Updated dependencies [bd9dc18]
+- Updated dependencies [5db2767]
+- Updated dependencies [414ff92]
+- Updated dependencies [e5a210a]
+  - @hyperdx/common-utils@0.2.0-beta.2
+
 ## 2.0.0-beta.12
 
 ### Patch Changes
